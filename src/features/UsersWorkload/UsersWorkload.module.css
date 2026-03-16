@@ -1,0 +1,112 @@
+.title {
+    margin: 0 0 16px;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.stateText,
+.errorText {
+    margin: 0;
+    font-size: 16px;
+}
+
+.loadingState {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.errorText {
+    color: #b91c1c;
+}
+
+.userList {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 16px;
+}
+
+.userItem {
+    padding: 16px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    background-color: #f9fafb;
+}
+
+.userHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.userName {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.userEstimate {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1d4ed8;
+}
+
+.projectsGrid {
+    display: grid;
+    gap: 12px;
+}
+
+.projectCard {
+    padding: 12px;
+    border-radius: 8px;
+    background-color: #ffffff;
+    border: 1px solid #dbeafe;
+}
+
+.projectHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.projectName {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.projectEstimate {
+    font-size: 13px;
+    font-weight: 600;
+    color: #2563eb;
+}
+
+.taskList {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 6px;
+}
+
+.taskItem {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.taskName {
+    color: #111827;
+}
+
+.taskEstimate {
+    color: #374151;
+    white-space: nowrap;
+}
